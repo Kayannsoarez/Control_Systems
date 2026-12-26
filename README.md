@@ -23,6 +23,7 @@ Os estudos ficam em duas pastas:
 | Notebook | Descrição |
 |---|---|
 | [01 - EDOs](Fundamentals/01_EDOs.ipynb) | Solução numérica de equações diferenciais |
+| [08 - Liga-desliga e PID](Fundamentals/08_OnOff_PID.ipynb) | Histerese, efeito dos termos P, I e D, ruído, saturação e anti-windup |
 
 ### Applications
 
