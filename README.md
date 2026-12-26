@@ -1,5 +1,5 @@
 # Control_Systems
-Repositório da disciplina **TI0118 - Introdução a Sistemas de Controle**, com os homeworks e estudos feitos em Python no Jupyter Notebook.
+Repositório da disciplina **TI0118 - Introdução aos Sistemas de Controle**, com os homeworks e estudos feitos em Python no Jupyter Notebook.
 
 ## Homeworks
 
@@ -13,10 +13,22 @@ O HW2 usa os dados da pasta [HW2/data](HW2/data). Os dois arquivos originais tin
 
 ## Estudos
 
+Os estudos ficam em duas pastas:
+
+* **Fundamentals** mostra os conceitos da disciplina com sistemas genéricos.
+* **Applications** resolve problemas de sistemas reais, em simulação.
+
+### Fundamentals
+
 | Notebook | Descrição |
 |---|---|
-| [EDOs](Theoretical/EDOs.ipynb) | Solução numérica de equações diferenciais |
-| [Covid](Experimental/Covid.ipynb) | Modelo SEIR da propagação da COVID-19 em um campus universitário |
+| [01 - EDOs](Fundamentals/01_EDOs.ipynb) | Solução numérica de equações diferenciais |
+
+### Applications
+
+| Notebook | Descrição |
+|---|---|
+| [01 - Covid](Applications/01_Covid.ipynb) | Modelo SEIR da propagação da COVID-19 em um campus universitário |
 
 ## Como executar
 
