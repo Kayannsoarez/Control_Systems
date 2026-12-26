@@ -30,6 +30,7 @@ Os estudos ficam em duas pastas:
 | Notebook | Descrição |
 |---|---|
 | [01 - Covid](Applications/01_Covid.ipynb) | Modelo SEIR da propagação da COVID-19 em um campus universitário |
+| [02 - Cruise Control](Applications/02_Cruise_Control.ipynb) | Controle de velocidade de um carro com PI, subidas, descidas e limite do acelerador |
 
 ## Como executar
 
